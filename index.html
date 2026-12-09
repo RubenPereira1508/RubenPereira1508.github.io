@@ -292,7 +292,7 @@ cloud · infrastructure as code · data pipelines
 $ echo $STATUS
 open_to_work=true</pre>
     </div>
-    <div class="tile num-t rv"><b class="grad" id="n-proj" data-to="11">11</b><span data-i="s1">projects</span></div>
+    <div class="tile num-t rv"><b class="grad" id="n-proj" data-to="14">14</b><span data-i="s1">projects</span></div>
     <div class="tile num-t rv" style="--c:var(--m)"><b class="grad" data-to="491">491</b><span data-i="s2">automated tests passing (AND-1 + NBAM)</span></div>
     <div class="tile num-t rv" style="--c:var(--b)"><b class="grad" data-to="11" data-suf="/11">11/11</b><span data-i="s3">dbt data tests passing</span></div>
     <div class="tile num-t rv" style="--c:var(--a)"><b class="grad" data-to="0.889" data-dec="3">0.889</b><span data-i="s4">R² of the AND-1 lineup rating model</span></div>
@@ -413,6 +413,30 @@ open_to_work=true</pre>
     <p>A phone app for two people to log bets, track bankroll, profit and hit rate per bookmaker, and export to Excel, replacing a shared spreadsheet.</p>
     <ul class="pts"><li>Server-rendered Next.js pages over Supabase, installable as a PWA.</li></ul>
     <ul class="chips"><li>Next.js</li><li>Supabase</li><li>PWA</li><li>Tailwind</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="app" style="--s:2">
+    <span class="num" aria-hidden="true">12</span>
+    <div class="top"><span class="tag">Software</span><span class="privnote">University project, Parallel Computing</span><h3>Matrix Multiplication Performance Study</h3></div>
+    
+    <p>A study of how memory access patterns and parallelism change the speed of matrix multiplication, measured with hardware counters.</p>
+    <ul class="pts"><li>Three algorithms (naive, line by line and blocked) in C++ and Java, measured with PAPI for time and L1/L2 cache misses.</li><li>Line order beat the naive version on time and cache misses; among block sizes, 512 had the fewest data cache misses.</li><li>Two OpenMP versions of the line algorithm, parallelising the outer or the middle loop; the outer-loop version was faster because it has less overhead.</li></ul>
+    <ul class="chips"><li>C++</li><li>Java</li><li>OpenMP</li><li>PAPI</li><li>Performance analysis</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="app" style="--s:2">
+    <span class="num" aria-hidden="true">13</span>
+    <div class="top"><span class="tag">Software</span><span class="privnote">University project, Artificial Intelligence</span><h3>Board Game with a Simulated Annealing AI</h3></div>
+    
+    <p>A turn-based board game in pygame with five piece types, three levels and a computer opponent.</p>
+    <ul class="pts"><li>Each piece type has its own move rules and move validation, and levels are loaded from JSON files.</li><li>The AI picks moves by simulated annealing: the temperature cools every turn, so it explores early and settles on the best moves later.</li></ul>
+    <ul class="chips"><li>Python</li><li>pygame</li><li>Simulated annealing</li><li>AI</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="data" style="--s:2">
+    <span class="num" aria-hidden="true">14</span>
+    <div class="top"><span class="tag">Data</span><span class="privnote">University project, Artificial Intelligence</span><h3>SDSS Galaxy Classifier</h3></div>
+    
+    <p>Machine learning to predict galaxy subclasses from Sloan Digital Sky Survey imaging data.</p>
+    <ul class="pts"><li>Six preprocessing steps (cleaning, encoding, outliers, normalisation, scaling, class balancing) and five models: random forest, SVM, logistic regression, KNN and a neural network. The course report quotes about 92% test accuracy.</li><li>Looking back, SMOTE ran before the train/test split, which leaks synthetic neighbours into the test set. Redoing it split-first brings accuracy from 0.913 to 0.882 and F1 from 0.915 to 0.777.</li></ul>
+    <ul class="chips"><li>Python</li><li>scikit-learn</li><li>SMOTE</li><li>Random forest</li><li>SVM</li><li>Neural network</li></ul>
     <div class="links"><span class="privnote">Private repository, code available on request</span></div>
   </article></div>
 </div></section>
@@ -565,7 +589,22 @@ const P = [
    en:{ t:"Betting Tracker", d:"A phone app for two people to log bets, track bankroll, profit and hit rate per bookmaker, and export to Excel, replacing a shared spreadsheet.",
      b:["Server-rendered Next.js pages over Supabase, installable as a PWA."] },
    pt:{ t:"Registo de Apostas", d:"Uma app de telemóvel para duas pessoas registarem apostas e acompanharem banca, lucro e taxa de acerto por casa, com exportação para Excel, a substituir uma folha de cálculo partilhada.",
-     b:["Páginas Next.js renderizadas no servidor sobre Supabase, instalável como PWA."] } }
+     b:["Páginas Next.js renderizadas no servidor sobre Supabase, instalável como PWA."] } },
+ { lane:"app", stack:["C++","Java","OpenMP","PAPI","Performance analysis"], url:null, repo:null,
+   en:{ t:"Matrix Multiplication Performance Study", d:"A study of how memory access patterns and parallelism change the speed of matrix multiplication, measured with hardware counters.",
+     b:["Three algorithms (naive, line by line and blocked) in C++ and Java, measured with PAPI for time and L1/L2 cache misses.","Line order beat the naive version on time and cache misses; among block sizes, 512 had the fewest data cache misses.","Two OpenMP versions of the line algorithm, parallelising the outer or the middle loop; the outer-loop version was faster because it has less overhead."] },
+   pt:{ t:"Estudo de Desempenho da Multiplicação de Matrizes", d:"Um estudo de como os padrões de acesso à memória e o paralelismo alteram a velocidade da multiplicação de matrizes, medido com contadores de hardware.",
+     b:["Três algoritmos (clássico, por linhas e por blocos) em C++ e Java, medidos com o PAPI em tempo e falhas de cache L1/L2.","A ordem por linhas venceu a clássica em tempo e falhas de cache; entre os tamanhos de bloco, o de 512 teve menos falhas de cache de dados.","Duas versões OpenMP do algoritmo por linhas, paralelizando o ciclo exterior ou o do meio; a do ciclo exterior foi mais rápida por ter menos overhead."] } },
+ { lane:"app", stack:["Python","pygame","Simulated annealing","AI"], url:null, repo:null,
+   en:{ t:"Board Game with a Simulated Annealing AI", d:"A turn-based board game in pygame with five piece types, three levels and a computer opponent.",
+     b:["Each piece type has its own move rules and move validation, and levels are loaded from JSON files.","The AI picks moves by simulated annealing: the temperature cools every turn, so it explores early and settles on the best moves later."] },
+   pt:{ t:"Jogo de Tabuleiro com IA de Simulated Annealing", d:"Um jogo de tabuleiro por turnos em pygame, com cinco tipos de peça, três níveis e um adversário controlado pelo computador.",
+     b:["Cada tipo de peça tem as suas regras de movimento e validação, e os níveis são carregados de ficheiros JSON.","A IA escolhe jogadas por simulated annealing: a temperatura baixa a cada turno, por isso explora no início e fixa-se nas melhores jogadas depois."] } },
+ { lane:"data", stack:["Python","scikit-learn","SMOTE","Random forest","SVM","Neural network"], url:null, repo:null,
+   en:{ t:"SDSS Galaxy Classifier", d:"Machine learning to predict galaxy subclasses from Sloan Digital Sky Survey imaging data.",
+     b:["Six preprocessing steps (cleaning, encoding, outliers, normalisation, scaling, class balancing) and five models: random forest, SVM, logistic regression, KNN and a neural network. The course report quotes about 92% test accuracy.","Looking back, SMOTE ran before the train/test split, which leaks synthetic neighbours into the test set. Redoing it split-first brings accuracy from 0.913 to 0.882 and F1 from 0.915 to 0.777."] },
+   pt:{ t:"Classificador de Galáxias SDSS", d:"Machine learning para prever subclasses de galáxias a partir de dados de imagem do Sloan Digital Sky Survey.",
+     b:["Seis passos de pré-processamento (limpeza, codificação, outliers, normalização, escala, balanceamento de classes) e cinco modelos: random forest, SVM, regressão logística, KNN e uma rede neuronal. O relatório da unidade curricular indica cerca de 92% de exatidão no teste.","Em retrospetiva, o SMOTE correu antes da divisão treino/teste, o que mete vizinhos sintéticos no teste. Refazendo com a divisão primeiro, a exatidão passa de 0,913 para 0,882 e o F1 de 0,915 para 0,777."] } }
 ];
 
 
@@ -599,7 +638,10 @@ const CTX = [
   ["Personal project","Projeto pessoal"], ["Personal project","Projeto pessoal"], ["",""],
   ["Personal project","Projeto pessoal"], ["Personal project","Projeto pessoal"], ["Personal project","Projeto pessoal"],
   ["",""], ["University group project","Trabalho de grupo da faculdade"], ["",""],
-  ["Personal side project, no client","Projeto pessoal, sem cliente"], ["Personal project","Projeto pessoal"]
+  ["Personal side project, no client","Projeto pessoal, sem cliente"], ["Personal project","Projeto pessoal"],
+  ["University project, Parallel Computing","Trabalho da faculdade, Computação Paralela"],
+  ["University project, Artificial Intelligence","Trabalho da faculdade, Inteligência Artificial"],
+  ["University project, Artificial Intelligence","Trabalho da faculdade, Inteligência Artificial"]
 ];
 console.assert(CTX.length === P.length, "CTX must match P");
 P.forEach((p, i) => { p.ctx = { en: CTX[i][0], pt: CTX[i][1] }; });
@@ -616,7 +658,7 @@ Object.assign(T.pt, {
 });
 
 let lang = "en", filter = "all", first = true;
-const SPANS = [2, 4, 3, 3, 2, 2, 2, 3, 3];
+const SPANS = [2, 4, 3, 3, 2, 2, 2, 3, 3, 2, 2, 2];
 const $ = (s) => document.querySelector(s);
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const tagName = () => ({ cloud:T[lang].f_cloud, data:T[lang].f_data, app:T[lang].f_app });
