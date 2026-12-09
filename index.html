@@ -3,8 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rúben Correia Pereira</title>
-<meta name="description" content="Rúben Correia Pereira, cloud and data engineer from Vila Real. Terraform, AWS, GCP, OpenStack, Airflow, dbt and distributed systems.">
+<title>Rúben Correia Pereira — Cloud &amp; Data Engineer</title>
+<meta name="description" content="Rúben Correia Pereira, cloud and data engineer from Vila Real, Portugal. Terraform, AWS, GCP, OpenStack, Airflow, dbt and distributed systems.">
+<meta name="theme-color" content="#06080f">
+<link rel="canonical" href="https://rubenpereira1508.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232ee6c5'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' text-anchor='middle' fill='%2305110f'%3ERC%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rúben Correia Pereira — Cloud &amp; Data Engineer">
+<meta property="og:description" content="Infrastructure as code, data pipelines and software projects. Terraform, AWS, GCP, Airflow, dbt.">
+<meta property="og:url" content="https://rubenpereira1508.github.io/">
+<meta property="og:image" content="https://rubenpereira1508.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rúben Correia Pereira — Cloud &amp; Data Engineer">
+<meta name="twitter:description" content="Infrastructure as code, data pipelines and software projects.">
+<meta name="twitter:image" content="https://rubenpereira1508.github.io/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rúben Correia Pereira","url":"https://rubenpereira1508.github.io/","jobTitle":"Cloud and data engineer","address":{"@type":"PostalAddress","addressLocality":"Vila Real","addressCountry":"PT"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Faculdade de Engenharia da Universidade do Porto"},{"@type":"CollegeOrUniversity","name":"Faculdade de Ciências da Universidade do Porto"}],"sameAs":["https://github.com/RubenPereira1508","https://www.linkedin.com/in/ruben-correia-2737052a6"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
@@ -27,6 +42,10 @@
 html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--text);font:400 1.02rem/1.65 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--text);color:#07090f;padding:8px 14px;border-radius:8px;font-weight:600}
+.skip:focus{left:8px}
 :focus-visible{outline:2px solid var(--a);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.02em}
@@ -184,6 +203,8 @@ footer{padding:44px 0 60px;text-align:center}
 .js .rv.in{opacity:1;translate:0 0}
 
 @media (max-width:980px){
+  .aurora i{filter:blur(60px)}
+  .aurora i:nth-child(3){display:none}
   .hero{grid-template-columns:1fr;min-height:0;padding-top:36px}
   .stage{max-width:520px;margin:0 auto}
   .feat,.lanes,.two{grid-template-columns:1fr}
@@ -205,6 +226,8 @@ footer{padding:44px 0 60px;text-align:center}
 </style>
 </head>
 <body>
+<a class="skip" href="#top" data-i="skip">Skip to content</a>
+<div class="sr" id="live" role="status" aria-live="polite"></div>
 <div class="progress" aria-hidden="true"><i id="prog"></i></div>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="grain" aria-hidden="true"></div>
@@ -235,20 +258,21 @@ footer{padding:44px 0 60px;text-align:center}
       <span class="pill"><i></i><span data-i="avail">Open to cloud and data roles</span></span>
       <h1>Rúben<br><span class="grad">Correia Pereira</span></h1>
       <p class="role" data-i="role">Cloud and data engineer · Vila Real, Portugal</p>
-      <p class="lede" data-i="lede"></p>
+      <p class="lede" data-i="lede">I hold an M.Sc. in Network and Computer Systems Engineering from FCUP, after a B.Sc. in Informatics Engineering at FEUP. I have designed and run private (OpenStack) and public (GCP) clouds, containerised workloads with Docker, and automated infrastructure with Terraform, Linux, Bash and Python.</p>
       <div class="cta">
         <a class="btn primary" href="#work" data-i="cta1">See my work</a>
         <a class="btn ghost" href="https://github.com/RubenPereira1508" target="_blank" rel="noopener">GitHub ↗</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/ruben-correia-2737052a6" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn ghost" id="cv" href="cv/Ruben-Correia-Pereira-CV.pdf" download hidden data-i="cv">Download CV</a>
       </div>
     </div>
     <div class="stage" id="stage">
-      <canvas id="gl" aria-label="3D model: cloud, pipeline and data layers. Drag to rotate."></canvas>
+      <canvas id="gl" role="img" tabindex="0" aria-label="3D model: cloud, pipeline and data layers. Drag or use the left and right arrow keys to rotate."></canvas>
       <span class="fchip" style="--c:var(--a);left:34%;top:2%">Terraform</span>
       <span class="fchip" style="--c:var(--b);right:0;top:26%;animation-delay:-2s">Airflow</span>
       <span class="fchip" style="--c:var(--m);left:0;bottom:30%;animation-delay:-4s">dbt</span>
       <span class="fchip" style="--c:var(--b);right:4%;bottom:14%;animation-delay:-1s">PostgreSQL</span>
-      <span class="mono hint" data-i="netcap">Drag to rotate</span>
+      <span class="mono hint" data-i="netcap">Drag or use ← → to rotate</span>
     </div>
   </div>
 </div>
@@ -261,24 +285,136 @@ footer{padding:44px 0 60px;text-align:center}
   <div class="bento">
     <div class="tile term rv">
       <div class="bar2"><i></i><i></i><i></i></div>
-      <pre id="term" aria-label="whoami"></pre>
+      <pre id="term" aria-label="whoami">$ whoami
+ruben-correia-pereira
+$ cat focus.txt
+cloud · infrastructure as code · data pipelines
+$ echo $STATUS
+open_to_work=true</pre>
     </div>
-    <div class="tile num-t rv"><b class="grad" data-to="11">11</b><span data-i="s1">projects</span></div>
-    <div class="tile num-t rv" style="--c:var(--m)"><b class="grad" data-to="44">44</b><span data-i="s2">engine tests passing (AND-1)</span></div>
+    <div class="tile num-t rv"><b class="grad" id="n-proj" data-to="11">11</b><span data-i="s1">projects</span></div>
+    <div class="tile num-t rv" style="--c:var(--m)"><b class="grad" data-to="491">491</b><span data-i="s2">automated tests passing (AND-1 + NBAM)</span></div>
     <div class="tile num-t rv" style="--c:var(--b)"><b class="grad" data-to="11" data-suf="/11">11/11</b><span data-i="s3">dbt data tests passing</span></div>
-    <div class="tile num-t rv" style="--c:var(--a)"><b class="grad" data-to="0.889" data-dec="3">0.889</b><span data-i="s4">R² of the rating model</span></div>
-    <div class="tile loc rv"><i class="dots"></i><span class="mono" data-i="loc_e">Based in</span><h3>Vila Real</h3><p data-i="loc_p">Portugal · studying in Porto</p></div>
+    <div class="tile num-t rv" style="--c:var(--a)"><b class="grad" data-to="0.889" data-dec="3">0.889</b><span data-i="s4">R² of the AND-1 lineup rating model</span></div>
+    <div class="tile loc rv"><i class="dots"></i><span class="mono" data-i="loc_e">Based in</span><h3>Vila Real</h3><p data-i="loc_p">Portugal · University of Porto graduate</p></div>
   </div>
 </div></section>
 
 <section id="work"><div class="wrap">
-  <div class="sh rv"><div><span class="mono eyebrow" data-i="work_e">Featured</span><h2 data-i="work_h">Featured work</h2><p data-i="work_p"></p></div></div>
-  <div class="feat" id="feat"></div>
+  <div class="sh rv"><div><span class="mono eyebrow" data-i="work_e">Featured</span><h2 data-i="work_h">Featured work</h2><p data-i="work_p">Two projects built end to end: one for infrastructure, one for data.</p></div></div>
+  <div class="feat" id="feat"><article class="card rv" data-lane="cloud" style="--s:3">
+    <span class="num" aria-hidden="true">01</span>
+    <div class="top"><span class="tag">Cloud</span><span class="privnote">Personal project</span><h3>Cloud Notes API</h3></div>
+    <div class="diagram" aria-hidden="true">
+    <div class="node hot">VPC 10.0.0.0/16
+      <div class="dg-row" style="margin-top:8px">
+        <div class="node">Public subnets<small>EC2 + FastAPI</small></div><span class="arrow">→</span>
+        <div class="node warm">Private subnets<small>RDS PostgreSQL</small></div>
+      </div>
+      <small style="display:block;margin-top:6px;color:var(--mute)">5432 from the app's security group only</small>
+    </div>
+    <div class="node">S3 attachments<small>private, encrypted, versioned</small></div>
+    <div class="bar">GitHub Actions: test → build image → fmt, validate, plan, apply, destroy on LocalStack</div></div>
+    <p>A small notes API deployed the way a cloud team would: infrastructure as code, a container image and a pipeline that proves the stack provisions on every push.</p>
+    <ul class="pts"><li>Terraform defines a VPC with public and private subnets, EC2, RDS, S3 and security groups. The database only accepts traffic from the app's security group.</li><li>One switch (use_localstack) points the same code at LocalStack or real AWS, so the whole stack is applied and destroyed in CI at zero cost.</li><li>GitHub Actions runs tests, builds and pushes the image, then runs fmt, validate, plan, apply and destroy.</li></ul>
+    <ul class="chips"><li>Terraform</li><li>AWS</li><li>Docker</li><li>GitHub Actions</li><li>LocalStack</li><li>FastAPI</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="data" style="--s:3">
+    <span class="num" aria-hidden="true">02</span>
+    <div class="top"><span class="tag">Data</span><span class="privnote">Personal project</span><h3>Crypto ELT Pipeline</h3></div>
+    <div class="diagram" aria-hidden="true">
+    <div class="dg-row">
+      <div class="node">CoinGecko API</div><span class="arrow">→</span>
+      <div class="node">Raw JSON<small>immutable snapshots</small></div><span class="arrow">→</span>
+      <div class="node warm">PostgreSQL<small>control table</small></div>
+    </div>
+    <div class="dg-row">
+      <div class="node hot">dbt<small>staging → 2 marts</small></div><span class="arrow">→</span>
+      <div class="node">Power BI</div>
+    </div>
+    <div class="bar">Airflow @daily: extract → load → dbt run → dbt test</div></div>
+    <p>An end-to-end ELT pipeline over the CoinGecko top-100: raw snapshots, a Postgres warehouse, dbt models and a daily Airflow schedule feeding Power BI.</p>
+    <ul class="pts"><li>The loader tracks every file in a control table and skips the ones it has already loaded, so history accumulates without re-importing old snapshots.</li><li>dbt builds a staging view and two marts (growth with moving averages, and a per-snapshot leaderboard); all 11 data tests pass.</li><li>Airflow runs extract, load, dbt run and dbt test in a separate virtualenv so dependencies never clash with Airflow's own.</li></ul>
+    <ul class="chips"><li>Python</li><li>Airflow</li><li>dbt</li><li>PostgreSQL</li><li>Docker</li><li>Power BI</li></ul>
+    <div class="links"><a href="https://github.com/RubenPereira1508/DataEngineerProj" target="_blank" rel="noopener">Code ↗</a></div>
+  </article></div>
 </div></section>
 
 <section id="projects"><div class="wrap">
-  <div class="sh rv"><div><span class="mono eyebrow" data-i="proj_e">Projects</span><h2 data-i="proj_h">More projects</h2><p data-i="proj_p"></p></div><div class="filters" id="filters" role="group" aria-label="Filter"></div></div>
-  <div class="grid" id="grid"></div>
+  <div class="sh rv"><div><span class="mono eyebrow" data-i="proj_e">Projects</span><h2 data-i="proj_h">More projects</h2><p data-i="proj_p">Games, models, distributed systems and earlier cloud work.</p></div><div class="filters" id="filters" role="group" aria-label="Filter"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="cloud" aria-pressed="false">Cloud</button><button type="button" data-f="data" aria-pressed="false">Data</button><button type="button" data-f="app" aria-pressed="false">Software</button></div></div>
+  <div class="grid" id="grid"><article class="card rv" data-lane="data" style="--s:2">
+    <span class="num" aria-hidden="true">03</span>
+    <div class="top"><span class="tag">Data</span><h3>Weather ETL and Data Warehouse</h3></div>
+    
+    <p>An automated ETL pipeline that ingests, cleans, validates and loads time-series weather data into a relational warehouse.</p>
+    <ul class="pts"><li>Containerised with Docker for reproducible batch runs.</li><li>Analytical schemas feed Power BI dashboards.</li></ul>
+    <ul class="chips"><li>Python</li><li>SQL</li><li>Docker</li><li>ETL</li><li>Data modeling</li><li>Power BI</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="app" style="--s:4">
+    <span class="num" aria-hidden="true">04</span>
+    <div class="top"><span class="tag">Software</span><span class="privnote">Personal project</span><h3>AND-1</h3></div>
+    
+    <p>A live NBA draft game for 2 to 8 friends: everyone rolls their own real team-season, drafts ten players in 35-second rounds, then the teams meet in a random 16-team playoff bracket.</p>
+    <ul class="pts"><li>A deterministic, seeded TypeScript engine means every browser computes the same lineups, bracket and scores from the picks stored on the server; its 44 tests pass.</li><li>Ratings come from era-adjusted stats over 1,314 real team-seasons; the lineup-to-net-rating regression fits with R² 0.889.</li><li>Postgres functions are the only way to write, so exclusivity and round rules are enforced by database constraints.</li></ul>
+    <ul class="chips"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Supabase</li><li>Vercel</li></ul>
+    <div class="links"><a href="https://and-1-sable.vercel.app" target="_blank" rel="noopener">Live site ↗</a><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="app" style="--s:3">
+    <span class="num" aria-hidden="true">05</span>
+    <div class="top"><span class="tag">Software</span><span class="privnote">Personal project</span><h3>NBAM, NBA Manager</h3></div>
+    
+    <p>A Football Manager style game for the NBA, built on real data: tactics, a live 2D match, 3D highlights, a season with injuries, the draft, contracts under a salary cap, trades and free agency.</p>
+    <ul class="pts"><li>A pure, seedable simulation engine, calibrated on real player stats; simulated player points, rebounds and assists correlate 0.96, 0.95 and 0.91 with the real ones.</li><li>Career saves in the browser, an 82-game calendar, play-in and best-of-seven playoffs.</li><li>The 3D highlights are directed from engine events, and the game stays playable offline.</li><li>447 Vitest tests pass, with the type-check and linter clean.</li></ul>
+    <ul class="chips"><li>React 19</li><li>TypeScript</li><li>Pixi.js</li><li>Three.js</li><li>Zustand</li><li>Vitest</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="app" style="--s:3">
+    <span class="num" aria-hidden="true">06</span>
+    <div class="top"><span class="tag">Software</span><span class="privnote">Personal project</span><h3>ProjBetsAI</h3></div>
+    
+    <p>A football and tennis prediction app installable as a phone app. Football blends Poisson, Dixon-Coles, Elo and a random forest; tennis adds a logistic model over Elo.</p>
+    <ul class="pts"><li>Backtests on a full season (2,039 matches, each predicted only from the past) cut 1X2 log-loss from 1.0030 to 0.9901. Weights were tuned on that same backtest, so treat the gain as an upper bound.</li><li>On out-of-sample ATP matches the model reaches 65.0% accuracy against 63.8% for Elo alone and 67.6% for bookmakers; the README says so plainly.</li><li>FastAPI on Render, a React PWA on Vercel, shared team notes in Supabase.</li></ul>
+    <ul class="chips"><li>Python</li><li>FastAPI</li><li>scikit-learn</li><li>React</li><li>Supabase</li><li>Render</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="cloud" style="--s:2">
+    <span class="num" aria-hidden="true">07</span>
+    <div class="top"><span class="tag">Cloud</span><h3>Private Cloud Infrastructure Platform</h3></div>
+    
+    <p>A private cloud on OpenStack with automated provisioning, elastic compute, dynamic storage and container orchestration.</p>
+    <ul class="pts"><li>Cloud networking, identity management (Keystone) and access-control policies.</li><li>Tuned for SLA compliance and resource efficiency.</li></ul>
+    <ul class="chips"><li>OpenStack</li><li>Eucalyptus</li><li>Linux / Bash</li><li>Docker</li><li>Cloud networking</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="cloud" style="--s:2">
+    <span class="num" aria-hidden="true">08</span>
+    <div class="top"><span class="tag">Cloud</span><span class="privnote">University group project</span><h3>Healthcare Cloud Backend</h3></div>
+    
+    <p>A healthcare-themed Google Cloud backend: a web app over BigQuery with serverless functions, built as a university group project.</p>
+    <ul class="pts"><li>Flask on App Engine over BigQuery, plus Cloud Functions, Cloud Storage and IAM roles.</li><li>Built with two teammates for a Cloud Computing course.</li></ul>
+    <ul class="chips"><li>GCP</li><li>App Engine</li><li>BigQuery</li><li>Cloud Functions</li><li>Cloud Storage</li><li>IAM</li><li>Python</li><li>Flask</li><li>SQL</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="app" style="--s:2">
+    <span class="num" aria-hidden="true">09</span>
+    <div class="top"><span class="tag">Software</span><h3>Resilient P2P Network</h3></div>
+    
+    <p>A fault-tolerant, decentralised peer-to-peer network in Java with custom consensus and resistance to Sybil attacks through S/Kademlia.</p>
+    <ul class="pts"><li>Analysed routing, packet flow, latency and the consistency of distributed nodes.</li></ul>
+    <ul class="chips"><li>Java</li><li>S/Kademlia</li><li>Distributed systems</li><li>Network security</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="app" style="--s:3">
+    <span class="num" aria-hidden="true">10</span>
+    <div class="top"><span class="tag">Software</span><span class="privnote">Personal side project, no client</span><h3>Tradicional e Petiscos</h3></div>
+    
+    <p>A personal side project, built for fun: an unofficial website concept for a restaurant in Vila Real, with no client and no affiliation. You stand at the door of a 3D room and click the bar to book, the tables for the menu and the kitchen for the house dishes.</p>
+    <ul class="pts"><li>Built with Three.js; opening hours and holiday closures are computed in Lisbon time.</li><li>Booking messages are generated in Portuguese and English; this is a demo flow with no real restaurant behind it.</li></ul>
+    <ul class="chips"><li>Three.js</li><li>JavaScript</li><li>WebGL</li><li>PT / EN</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article><article class="card rv" data-lane="app" style="--s:3">
+    <span class="num" aria-hidden="true">11</span>
+    <div class="top"><span class="tag">Software</span><span class="privnote">Personal project</span><h3>Betting Tracker</h3></div>
+    
+    <p>A phone app for two people to log bets, track bankroll, profit and hit rate per bookmaker, and export to Excel, replacing a shared spreadsheet.</p>
+    <ul class="pts"><li>Server-rendered Next.js pages over Supabase, installable as a PWA.</li></ul>
+    <ul class="chips"><li>Next.js</li><li>Supabase</li><li>PWA</li><li>Tailwind</li></ul>
+    <div class="links"><span class="privnote">Private repository, code available on request</span></div>
+  </article></div>
 </div></section>
 
 <section id="skills"><div class="wrap">
@@ -297,17 +433,17 @@ footer{padding:44px 0 60px;text-align:center}
   <div class="tile rv">
     <h3 data-i="edu_h">Education</h3>
     <div class="tl">
-      <div><span class="mono" data-i="edu1_d">In progress</span><span data-i="edu1"></span></div>
-      <div><span class="mono" data-i="edu2_d">Concluded</span><span data-i="edu2"></span></div>
-      <div><span class="mono">2024 – 2025</span><span data-i="edu3"></span></div>
+      <div><span class="mono" data-i="edu1_d">Concluded</span><span data-i="edu1">M.Sc. in Network and Computer Systems Engineering, FCUP, University of Porto</span></div>
+      <div><span class="mono" data-i="edu2_d">Concluded</span><span data-i="edu2">B.Sc. in Informatics Engineering, FEUP, University of Porto</span></div>
+      <div><span class="mono">2024 – 2025</span><span data-i="edu3">Erasmus+ academic mobility, Politechnika Krakowska, Poland</span></div>
     </div>
   </div>
   <div class="tile rv">
     <h3 data-i="ex_h">Beyond the degree</h3>
     <div class="tl">
-      <div><span class="mono">2026</span><span data-i="ex1"></span></div>
-      <div><span class="mono">EBEC Porto</span><span data-i="ex2"></span></div>
-      <div><span class="mono">AEFCUP</span><span data-i="ex3"></span></div>
+      <div><span class="mono">2026</span><span data-i="ex1">Hackathon “Solve & Conquer” at UTAD: engineering and algorithmic challenges under tight deadlines.</span></div>
+      <div><span class="mono">EBEC Porto</span><span data-i="ex2">24-hour team competition: designed and deployed engineering solutions.</span></div>
+      <div><span class="mono">AEFCUP</span><span data-i="ex3">Active member of the FCUP Students’ Association.</span></div>
     </div>
   </div>
 </div></section>
@@ -315,10 +451,10 @@ footer{padding:44px 0 60px;text-align:center}
 <section id="contact"><div class="wrap">
   <div class="cta-card rv">
     <h2 data-i="ct_h">Let’s build something reliable.</h2>
-    <p data-i="ct_p"></p>
-    <span class="mail grad">rubencorreia1508@gmail.com</span>
+    <p data-i="ct_p">Open to cloud, infrastructure and data engineering roles and internships. The quickest way to reach me is email.</p>
+    <a class="mail grad" id="mail" href="https://www.linkedin.com/in/ruben-correia-2737052a6" target="_blank" rel="noopener">LinkedIn ↗</a>
     <div class="row">
-      <a class="btn primary" href="mailto:rubencorreia1508@gmail.com" data-i="ct_mail">Write an email</a>
+      <a class="btn primary" id="mailbtn" href="#contact" hidden data-i="ct_mail">Write an email</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/ruben-correia-2737052a6" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn ghost" href="https://github.com/RubenPereira1508" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
@@ -332,14 +468,11 @@ const T = {
   en: {
     nav_projects:"Projects", nav_skills:"Skills", nav_contact:"Contact",
     role:"Cloud and data engineer · Vila Real, Portugal",
-    h1:"Infrastructure and data pipelines you can <em>rerun</em> safely.",
-    lede:"I am finishing an M.Sc. in Network and Computer Systems Engineering at FCUP, after a B.Sc. in Informatics Engineering at FEUP. I have designed and run private (OpenStack) and public (GCP) clouds, containerised workloads with Docker, and automated infrastructure with Terraform, Linux, Bash and Python.",
-    netcap:"Cloud, pipeline, data: the three layers I build. Drag to rotate.",
-    skills_h:"What I work with", skills_sub:"from the CV",
+    lede:"I hold an M.Sc. in Network and Computer Systems Engineering from FCUP, after a B.Sc. in Informatics Engineering at FEUP. I have designed and run private (OpenStack) and public (GCP) clouds, containerised workloads with Docker, and automated infrastructure with Terraform, Linux, Bash and Python.",
+    skills_h:"What I work with",
     lane_cloud:"Cloud and infrastructure", lane_data:"Data", lane_sys:"Systems and software",
-    proj_h:"Projects",
     f_all:"All", f_cloud:"Cloud", f_data:"Data", f_app:"Software",
-    edu_h:"Education", edu1_d:"In progress", edu2_d:"Concluded",
+    edu_h:"Education", edu1_d:"Concluded", edu2_d:"Concluded",
     edu1:"M.Sc. in Network and Computer Systems Engineering, FCUP, University of Porto",
     edu2:"B.Sc. in Informatics Engineering, FEUP, University of Porto",
     edu3:"Erasmus+ academic mobility, Politechnika Krakowska, Poland",
@@ -347,22 +480,20 @@ const T = {
     ex1:"Hackathon “Solve & Conquer” at UTAD: engineering and algorithmic challenges under tight deadlines.",
     ex2:"24-hour team competition: designed and deployed engineering solutions.",
     ex3:"Active member of the FCUP Students’ Association.",
-    ct_h:"Contact",
     ct_p:"Open to cloud, infrastructure and data engineering roles and internships. The quickest way to reach me is email.",
     ct_mail:"Write an email",
-    live:"Live site", code:"Code"
+    live:"Live site", code:"Code",
+    skip:"Skip to content", cv:"Download CV", ttl:"Rúben Correia Pereira — Cloud & Data Engineer",
+    a_lang:"Language: English", a_theme:"Theme changed"
   },
   pt: {
     nav_projects:"Projetos", nav_skills:"Competências", nav_contact:"Contacto",
     role:"Engenheiro de cloud e dados · Vila Real, Portugal",
-    h1:"Infraestrutura e pipelines de dados que se podem <em>repetir</em> sem medo.",
-    lede:"Estou a concluir o mestrado em Engenharia de Redes e Sistemas Informáticos na FCUP, depois da licenciatura em Engenharia Informática na FEUP. Desenhei e operei clouds privadas (OpenStack) e públicas (GCP), containerizei serviços com Docker e automatizei infraestrutura com Terraform, Linux, Bash e Python.",
-    netcap:"Cloud, pipeline, dados: as três camadas que construo. Arrasta para rodar.",
-    skills_h:"Com o que trabalho", skills_sub:"do CV",
+    lede:"Concluí o mestrado em Engenharia de Redes e Sistemas Informáticos na FCUP, depois da licenciatura em Engenharia Informática na FEUP. Desenhei e operei clouds privadas (OpenStack) e públicas (GCP), containerizei serviços com Docker e automatizei infraestrutura com Terraform, Linux, Bash e Python.",
+    skills_h:"Com o que trabalho",
     lane_cloud:"Cloud e infraestrutura", lane_data:"Dados", lane_sys:"Sistemas e software",
-    proj_h:"Projetos",
     f_all:"Todos", f_cloud:"Cloud", f_data:"Dados", f_app:"Software",
-    edu_h:"Formação", edu1_d:"Em curso", edu2_d:"Concluída",
+    edu_h:"Formação", edu1_d:"Concluída", edu2_d:"Concluída",
     edu1:"Mestrado em Engenharia de Redes e Sistemas Informáticos, FCUP, Universidade do Porto",
     edu2:"Licenciatura em Engenharia Informática, FEUP, Universidade do Porto",
     edu3:"Mobilidade Erasmus+, Politechnika Krakowska, Polónia",
@@ -370,10 +501,11 @@ const T = {
     ex1:"Hackathon “Solve & Conquer” na UTAD: desafios de engenharia e algoritmia com prazos apertados.",
     ex2:"Competição de equipa de 24 horas: desenhar e implementar soluções de engenharia.",
     ex3:"Membro ativo da Associação de Estudantes da FCUP.",
-    ct_h:"Contacto",
     ct_p:"Disponível para funções e estágios em cloud, infraestrutura e engenharia de dados. O contacto mais rápido é por email.",
     ct_mail:"Escrever um email",
-    live:"Site ao vivo", code:"Código"
+    live:"Site ao vivo", code:"Código",
+    skip:"Saltar para o conteúdo", cv:"Descarregar CV", ttl:"Rúben Correia Pereira — Engenheiro de Cloud e Dados",
+    a_lang:"Idioma: português", a_theme:"Tema alterado"
   }
 };
 
@@ -386,9 +518,9 @@ const P = [
      b:["O Terraform define uma VPC com sub-redes públicas e privadas, EC2, RDS, S3 e security groups. A base de dados só aceita tráfego do security group da aplicação.","Uma variável (use_localstack) aponta o mesmo código para o LocalStack ou para a AWS real, por isso a stack é aplicada e destruída no CI sem custos.","O GitHub Actions corre testes, constrói e publica a imagem, e depois corre fmt, validate, plan, apply e destroy."] } },
  { lane:"data", stack:["Python","Airflow","dbt","PostgreSQL","Docker","Power BI"], url:null, repo:null,
    en:{ t:"Crypto ELT Pipeline", d:"An end-to-end ELT pipeline over the CoinGecko top-100: raw snapshots, a Postgres warehouse, dbt models and a daily Airflow schedule feeding Power BI.",
-     b:["The loader tracks every file in a control table, so reruns never duplicate a snapshot and history accumulates.","dbt builds a staging view and two marts (growth with moving averages, and a per-snapshot leaderboard); all 11 data tests pass.","Airflow runs extract, load, dbt run and dbt test in a separate virtualenv so dependencies never clash with Airflow's own."] },
+     b:["The loader tracks every file in a control table and skips the ones it has already loaded, so history accumulates without re-importing old snapshots.","dbt builds a staging view and two marts (growth with moving averages, and a per-snapshot leaderboard); all 11 data tests pass.","Airflow runs extract, load, dbt run and dbt test in a separate virtualenv so dependencies never clash with Airflow's own."] },
    pt:{ t:"Pipeline ELT de Cripto", d:"Uma pipeline ELT de ponta a ponta sobre o top 100 da CoinGecko: snapshots em bruto, um warehouse em Postgres, modelos dbt e um agendamento diário no Airflow que alimenta o Power BI.",
-     b:["O loader regista cada ficheiro numa tabela de controlo, por isso reexecuções nunca duplicam um snapshot e o histórico acumula.","O dbt constrói uma view de staging e dois marts (crescimento com médias móveis e um leaderboard por snapshot); os 11 testes de dados passam.","O Airflow corre extract, load, dbt run e dbt test num virtualenv separado, para as dependências não colidirem com as do próprio Airflow."] } },
+     b:["O loader regista cada ficheiro numa tabela de controlo e ignora os que já carregou, por isso o histórico acumula sem reimportar snapshots antigos.","O dbt constrói uma view de staging e dois marts (crescimento com médias móveis e um leaderboard por snapshot); os 11 testes de dados passam.","O Airflow corre extract, load, dbt run e dbt test num virtualenv separado, para as dependências não colidirem com as do próprio Airflow."] } },
  { lane:"data", stack:["Python","SQL","Docker","ETL","Data modeling","Power BI"], url:null, repo:null,
    en:{ t:"Weather ETL and Data Warehouse", d:"An automated ETL pipeline that ingests, cleans, validates and loads time-series weather data into a relational warehouse.",
      b:["Containerised with Docker for reproducible batch runs.","Analytical schemas feed Power BI dashboards."] },
@@ -399,36 +531,36 @@ const P = [
      b:["A deterministic, seeded TypeScript engine means every browser computes the same lineups, bracket and scores from the picks stored on the server; its 44 tests pass.","Ratings come from era-adjusted stats over 1,314 real team-seasons; the lineup-to-net-rating regression fits with R² 0.889.","Postgres functions are the only way to write, so exclusivity and round rules are enforced by database constraints."] },
    pt:{ t:"AND-1", d:"Um jogo de draft da NBA ao vivo para 2 a 8 amigos: cada um lança a sua equipa-época real, escolhe dez jogadores em rondas de 35 segundos e as equipas defrontam-se num quadro de playoffs de 16 equipas sorteado.",
      b:["Um motor em TypeScript, determinístico e com sementes, faz com que todos os browsers calculem as mesmas equipas, quadro e resultados a partir das escolhas guardadas no servidor; os 44 testes passam.","As classificações vêm de estatísticas ajustadas por época sobre 1 314 equipas-época reais; a regressão equipa-para-net-rating tem R² de 0,889.","Funções Postgres são a única forma de escrever, por isso a exclusividade e as regras de ronda são garantidas por constraints da base de dados."] } },
- { lane:"app", stack:["React 19","TypeScript","Pixi.js","Three.js","Zustand","Vitest"], url:null, repo:"https://github.com/RubenPereira1508/NBAM",
+ { lane:"app", stack:["React 19","TypeScript","Pixi.js","Three.js","Zustand","Vitest"], url:null, repo:null,
    en:{ t:"NBAM, NBA Manager", d:"A Football Manager style game for the NBA, built on real data: tactics, a live 2D match, 3D highlights, a season with injuries, the draft, contracts under a salary cap, trades and free agency.",
-     b:["A pure, seedable simulation engine, tuned against real league averages; simulated player points, rebounds and assists correlate 0.96, 0.95 and 0.91 with the real ones.","Career saves in the browser, an 82-game calendar, play-in and best-of-seven playoffs.","The 3D highlights are directed from engine events, and the game stays playable offline."] },
+     b:["A pure, seedable simulation engine, calibrated on real player stats; simulated player points, rebounds and assists correlate 0.96, 0.95 and 0.91 with the real ones.","Career saves in the browser, an 82-game calendar, play-in and best-of-seven playoffs.","The 3D highlights are directed from engine events, and the game stays playable offline.","447 Vitest tests pass, with the type-check and linter clean."] },
    pt:{ t:"NBAM, NBA Manager", d:"Um jogo ao estilo Football Manager para a NBA, com dados reais: táticas, jogo 2D em direto, destaques em 3D, uma época com lesões, draft, contratos com teto salarial, trocas e agentes livres.",
-     b:["Um motor de simulação puro e com sementes, afinado com médias reais da liga; pontos, ressaltos e assistências simulados correlacionam 0,96, 0,95 e 0,91 com os reais.","Carreira guardada no browser, calendário de 82 jogos, play-in e playoffs à melhor de sete.","Os destaques em 3D são realizados a partir dos eventos do motor, e o jogo funciona offline."] } },
+     b:["Um motor de simulação puro e com sementes, calibrado com estatísticas reais de jogadores; pontos, ressaltos e assistências simulados correlacionam 0,96, 0,95 e 0,91 com os reais.","Carreira guardada no browser, calendário de 82 jogos, play-in e playoffs à melhor de sete.","Os destaques em 3D são realizados a partir dos eventos do motor, e o jogo funciona offline.","447 testes Vitest passam, com type-check e linter limpos."] } },
  { lane:"app", stack:["Python","FastAPI","scikit-learn","React","Supabase","Render"], url:null, repo:null,
    en:{ t:"ProjBetsAI", d:"A football and tennis prediction app installable as a phone app. Football blends Poisson, Dixon-Coles, Elo and a random forest; tennis adds a logistic model over Elo.",
-     b:["Backtests on a full season (2,039 matches, each predicted only from the past) cut 1X2 log-loss from 1.0030 to 0.9901.","On out-of-sample ATP matches the model reaches 65.0% accuracy against 63.8% for Elo alone and 67.6% for bookmakers; the README says so plainly.","FastAPI on Render, a React PWA on Vercel, shared team notes in Supabase."] },
+     b:["Backtests on a full season (2,039 matches, each predicted only from the past) cut 1X2 log-loss from 1.0030 to 0.9901. Weights were tuned on that same backtest, so treat the gain as an upper bound.","On out-of-sample ATP matches the model reaches 65.0% accuracy against 63.8% for Elo alone and 67.6% for bookmakers; the README says so plainly.","FastAPI on Render, a React PWA on Vercel, shared team notes in Supabase."] },
    pt:{ t:"ProjBetsAI", d:"Uma app de previsões de futebol e ténis, instalável no telemóvel. O futebol combina Poisson, Dixon-Coles, Elo e uma random forest; o ténis acrescenta um modelo logístico sobre o Elo.",
-     b:["Backtests numa época inteira (2 039 jogos, cada um previsto só com o passado) reduziram o log-loss 1X2 de 1,0030 para 0,9901.","Em jogos ATP fora da amostra o modelo acerta 65,0%, contra 63,8% só com Elo e 67,6% das casas de apostas; o README diz-o claramente.","FastAPI no Render, PWA em React no Vercel, notas partilhadas da equipa no Supabase."] } },
+     b:["Backtests numa época inteira (2 039 jogos, cada um previsto só com o passado) reduziram o log-loss 1X2 de 1,0030 para 0,9901. Os pesos foram afinados nesse mesmo backtest, por isso o ganho deve ler-se como um limite superior.","Em jogos ATP fora da amostra o modelo acerta 65,0%, contra 63,8% só com Elo e 67,6% das casas de apostas; o README diz-o claramente.","FastAPI no Render, PWA em React no Vercel, notas partilhadas da equipa no Supabase."] } },
  { lane:"cloud", stack:["OpenStack","Eucalyptus","Linux / Bash","Docker","Cloud networking"], url:null, repo:null,
    en:{ t:"Private Cloud Infrastructure Platform", d:"A private cloud on OpenStack with automated provisioning, elastic compute, dynamic storage and container orchestration.",
      b:["Cloud networking, identity management (Keystone) and access-control policies.","Tuned for SLA compliance and resource efficiency."] },
    pt:{ t:"Plataforma de Cloud Privada", d:"Uma cloud privada em OpenStack com provisionamento automatizado, computação elástica, armazenamento dinâmico e orquestração de contentores.",
      b:["Redes cloud, gestão de identidade (Keystone) e políticas de controlo de acesso.","Otimizada para cumprimento de SLA e eficiência de recursos."] } },
- { lane:"cloud", stack:["GCP","App Engine","Cloud Functions","Cloud Storage","IAM","Python","SQL"], url:null, repo:null,
-   en:{ t:"Healthcare Cloud Backend", d:"A scalable, highly available Google Cloud backend to process and store critical medical workloads.",
-     b:["Serverless functions, structured Cloud Storage and tightly scoped IAM roles.","Automated operational tasks."] },
-   pt:{ t:"Backend Cloud para Saúde", d:"Um backend escalável e de alta disponibilidade na Google Cloud para processar e guardar cargas médicas críticas.",
-     b:["Funções serverless, Cloud Storage estruturado e papéis IAM com permissões restritas.","Tarefas operacionais automatizadas."] } },
+ { lane:"cloud", stack:["GCP","App Engine","BigQuery","Cloud Functions","Cloud Storage","IAM","Python","Flask","SQL"], url:null, repo:null,
+   en:{ t:"Healthcare Cloud Backend", d:"A healthcare-themed Google Cloud backend: a web app over BigQuery with serverless functions, built as a university group project.",
+     b:["Flask on App Engine over BigQuery, plus Cloud Functions, Cloud Storage and IAM roles.","Built with two teammates for a Cloud Computing course."] },
+   pt:{ t:"Backend Cloud para Saúde", d:"Um backend na Google Cloud com tema de saúde: uma aplicação web sobre BigQuery com funções serverless, feita num trabalho de grupo da faculdade.",
+     b:["Flask no App Engine sobre BigQuery, com Cloud Functions, Cloud Storage e papéis IAM.","Feito com dois colegas numa unidade curricular de Cloud Computing."] } },
  { lane:"app", stack:["Java","S/Kademlia","Distributed systems","Network security"], url:null, repo:null,
    en:{ t:"Resilient P2P Network", d:"A fault-tolerant, decentralised peer-to-peer network in Java with custom consensus and resistance to Sybil attacks through S/Kademlia.",
      b:["Analysed routing, packet flow, latency and the consistency of distributed nodes."] },
    pt:{ t:"Rede P2P Resiliente", d:"Uma rede peer-to-peer descentralizada e tolerante a falhas em Java, com consenso próprio e resistência a ataques Sybil através de S/Kademlia.",
      b:["Análise de encaminhamento, fluxo de pacotes, latência e consistência de nós distribuídos."] } },
  { lane:"app", stack:["Three.js","JavaScript","WebGL","PT / EN"], url:null, repo:null,
-   en:{ t:"Tradicional e Petiscos", d:"A website concept for a restaurant in Vila Real: you stand at the door of a 3D room and click the bar to book, the tables for the menu and the kitchen for the house dishes.",
-     b:["Built with Three.js; opening hours and holiday closures are computed in Lisbon time.","Bookings are emailed to the restaurant, in Portuguese and English."] },
-   pt:{ t:"Tradicional e Petiscos", d:"Um conceito de website para um restaurante em Vila Real: está-se à porta de uma sala 3D e clica-se no balcão para reservar, nas mesas para a ementa e na cozinha para os pratos da casa.",
-     b:["Feito com Three.js; horário e encerramentos de férias calculados na hora de Lisboa.","As reservas seguem por email para o restaurante, em português e inglês."] } },
+   en:{ t:"Tradicional e Petiscos", d:"A personal side project, built for fun: an unofficial website concept for a restaurant in Vila Real, with no client and no affiliation. You stand at the door of a 3D room and click the bar to book, the tables for the menu and the kitchen for the house dishes.",
+     b:["Built with Three.js; opening hours and holiday closures are computed in Lisbon time.","Booking messages are generated in Portuguese and English; this is a demo flow with no real restaurant behind it."] },
+   pt:{ t:"Tradicional e Petiscos", d:"Um projeto pessoal, feito por gosto: um conceito não oficial de website para um restaurante de Vila Real, sem cliente e sem afiliação. Está-se à porta de uma sala 3D e clica-se no balcão para reservar, nas mesas para a ementa e na cozinha para os pratos da casa.",
+     b:["Feito com Three.js; horário e encerramentos de férias calculados na hora de Lisboa.","As mensagens de reserva são geradas em português e inglês; é um fluxo de demonstração, sem restaurante real por trás."] } },
  { lane:"app", stack:["Next.js","Supabase","PWA","Tailwind"], url:null, repo:null,
    en:{ t:"Betting Tracker", d:"A phone app for two people to log bets, track bankroll, profit and hit rate per bookmaker, and export to Excel, replacing a shared spreadsheet.",
      b:["Server-rendered Next.js pages over Supabase, installable as a PWA."] },
@@ -439,7 +571,7 @@ const P = [
 
 Object.assign(T.en, {
   nav_work:"Work", avail:"Open to cloud and data roles", cta1:"See my work",
-  s1:"projects", s2:"engine tests passing (AND-1)", s3:"dbt data tests passing", s4:"R² of the rating model",
+  s1:"projects", s2:"automated tests passing (AND-1 + NBAM)", s3:"dbt data tests passing", s4:"R² of the AND-1 lineup rating model",
   work_h:"Featured work", work_p:"Two projects built end to end: one for infrastructure, one for data.",
   proj_h:"More projects", proj_p:"Games, models, distributed systems and earlier cloud work.",
   ct_h:"Let’s build something reliable.", priv:"Private repository, code available on request",
@@ -449,7 +581,7 @@ Object.assign(T.en, {
 });
 Object.assign(T.pt, {
   nav_work:"Trabalho", avail:"Disponível para funções de cloud e dados", cta1:"Ver o meu trabalho",
-  s1:"projetos", s2:"testes do motor a passar (AND-1)", s3:"testes dbt a passar", s4:"R² do modelo de classificações",
+  s1:"projetos", s2:"testes automáticos a passar (AND-1 + NBAM)", s3:"testes dbt a passar", s4:"R² do modelo de classificações do AND-1",
   work_h:"Trabalho em destaque", work_p:"Dois projetos feitos de ponta a ponta: um de infraestrutura, outro de dados.",
   proj_h:"Mais projetos", proj_p:"Jogos, modelos, sistemas distribuídos e trabalho anterior em cloud.",
   ct_h:"Vamos construir algo fiável.", priv:"Repositório privado, código disponível a pedido",
@@ -458,20 +590,29 @@ Object.assign(T.pt, {
   d_src:"API CoinGecko", d_raw:"JSON em bruto", d_rawn:"snapshots imutáveis", d_pg:"PostgreSQL", d_pgn:"tabela de controlo", d_dbt:"dbt", d_dbtn:"staging → 2 marts", d_bi:"Power BI", d_air:"Airflow @diário: extract → load → dbt run → dbt test"
 });
 
-/* Only the Crypto ELT repo (P[1]) is public. Put its URL in DATAENG_REPO to show the Code button. */
+/* Public on GitHub: only DataEngineerProj (the Crypto ELT, P[1]). Every other repo is private. */
 const DATAENG_REPO = "https://github.com/RubenPereira1508/DataEngineerProj";
-P.forEach((p, i) => { p.priv = i !== 1; if (i !== 1) p.repo = null; });
-P[1].repo = DATAENG_REPO;
+P.forEach((p) => { p.repo = null; p.priv = true; });
+P[1].repo = DATAENG_REPO; P[1].priv = false;
+/* Short context label per card, same order as P. Empty string = no label. Fill in the blanks. */
+const CTX = [
+  ["Personal project","Projeto pessoal"], ["Personal project","Projeto pessoal"], ["",""],
+  ["Personal project","Projeto pessoal"], ["Personal project","Projeto pessoal"], ["Personal project","Projeto pessoal"],
+  ["",""], ["University group project","Trabalho de grupo da faculdade"], ["",""],
+  ["Personal side project, no client","Projeto pessoal, sem cliente"], ["Personal project","Projeto pessoal"]
+];
+console.assert(CTX.length === P.length, "CTX must match P");
+P.forEach((p, i) => { p.ctx = { en: CTX[i][0], pt: CTX[i][1] }; });
 
 Object.assign(T.en, {
-  nav_about:"About", about_e:"About", about_h:"A bit about me", loc_e:"Based in", loc_p:"Portugal · studying in Porto",
+  nav_about:"About", about_e:"About", about_h:"A bit about me", loc_e:"Based in", loc_p:"Portugal · University of Porto graduate",
   work_e:"Featured", proj_e:"Projects", skills_e:"Skills", foot:"Rúben Correia Pereira · Vila Real, Portugal · built by hand with HTML, CSS and three.js",
-  netcap:"Drag to rotate"
+  netcap:"Drag or use ← → to rotate"
 });
 Object.assign(T.pt, {
-  nav_about:"Sobre", about_e:"Sobre", about_h:"Um pouco sobre mim", loc_e:"Baseado em", loc_p:"Portugal · a estudar no Porto",
+  nav_about:"Sobre", about_e:"Sobre", about_h:"Um pouco sobre mim", loc_e:"Baseado em", loc_p:"Portugal · formado pela Universidade do Porto",
   work_e:"Destaque", proj_e:"Projetos", skills_e:"Competências", foot:"Rúben Correia Pereira · Vila Real, Portugal · feito à mão com HTML, CSS e three.js",
-  netcap:"Arrasta para rodar"
+  netcap:"Arrasta ou usa ← → para rodar"
 });
 
 let lang = "en", filter = "all", first = true;
@@ -512,7 +653,7 @@ function cardHTML(p, i, featured, span) {
   ].join("");
   return `<article class="card ${first ? "rv" : "rv in"}" data-lane="${p.lane}" style="--s:${span || 2}">
     <span class="num" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
-    <div class="top"><span class="tag">${tagName()[p.lane]}</span><h3>${esc(c.t)}</h3></div>
+    <div class="top"><span class="tag">${tagName()[p.lane]}</span>${p.ctx && p.ctx[lang] ? `<span class="privnote">${esc(p.ctx[lang])}</span>` : ""}<h3>${esc(c.t)}</h3></div>
     ${featured ? diagram(i) : ""}
     <p>${esc(c.d)}</p>
     <ul class="pts">${c.b.map((x)=>`<li>${esc(x)}</li>`).join("")}</ul>
@@ -537,7 +678,9 @@ function setLang(l) {
   lang = l;
   document.documentElement.lang = l;
   document.querySelectorAll("[data-i]").forEach((el) => { const v = T[l][el.dataset.i]; if (v != null) el.innerHTML = v; });
+  document.title = T[l].ttl;
   renderFilters(); renderCards();
+  if (!first) $("#live").textContent = T[l].a_lang;
   try { localStorage.setItem("lang", l); } catch (e) {}
 }
 $("#lang").addEventListener("click", () => setLang(lang === "en" ? "pt" : "en"));
@@ -550,7 +693,7 @@ $("#filters").addEventListener("click", (e) => {
 function setTheme(t, save) {
   document.documentElement.dataset.theme = t;
   document.querySelectorAll("#themes button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.t === t)));
-  if (save) { try { localStorage.setItem("theme", t); } catch (e) {} }
+  if (save) { try { localStorage.setItem("theme", t); } catch (e) {} $("#live").textContent = T[lang].a_theme + ": " + t; }
   window.dispatchEvent(new Event("themechange"));
 }
 $("#themes").addEventListener("click", (e) => { const b = e.target.closest("button[data-t]"); if (b) setTheme(b.dataset.t, true); });
@@ -576,7 +719,7 @@ function count(el) {
 const TERM = [
   ["p", "$ ", "whoami"], ["o", "", "ruben-correia-pereira"],
   ["p", "$ ", "cat focus.txt"], ["o", "", "cloud · infrastructure as code · data pipelines"],
-  ["p", "$ ", "ls projects | wc -l"], ["o", "", "11"],
+  ["p", "$ ", "ls projects | wc -l"], ["o", "", String(P.length)],
   ["p", "$ ", "terraform plan"], ["o", "", "No changes. Your infrastructure matches the configuration."],
   ["p", "$ ", "echo $STATUS"], ["o", "", "open_to_work=true"]
 ];
@@ -626,6 +769,17 @@ addEventListener("scroll", () => {
   const h = document.documentElement; prog.style.transform = `scaleX(${(h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)).toFixed(4)})`;
 }, { passive: true });
 
+/* single source for the project counter */
+{ const n = $("#n-proj"); n.dataset.to = P.length; n.textContent = P.length; }
+/* email is assembled here so it is not sitting in the HTML for scrapers */
+(function () {
+  const a = ["rubencorreia1508", "gmail.com"].join("@"), m = $("#mail"), b = $("#mailbtn");
+  m.textContent = a; m.href = "mailto:" + a; m.removeAttribute("target"); m.removeAttribute("rel");
+  b.href = "mailto:" + a; b.hidden = false;
+})();
+/* CV button only appears when the file exists (put it in /cv/) */
+fetch("cv/Ruben-Correia-Pereira-CV.pdf", { method: "HEAD" }).then((r) => { if (r.ok) $("#cv").hidden = false; }).catch(() => {});
+
 document.documentElement.classList.add("js");
 let savedL = null, savedT = null; try { savedL = localStorage.getItem("lang"); savedT = localStorage.getItem("theme"); } catch (e) {}
 setTheme(["aurora","sunset","ocean","acid"].includes(savedT) ? savedT : "aurora", false);
@@ -640,7 +794,7 @@ function init() {
   const cv = document.getElementById("gl"), stage = document.getElementById("stage");
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, powerPreference: "low-power" });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, innerWidth < 700 ? 1.5 : 2));
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
   camera.position.set(0, 1.3, 16); camera.lookAt(0, 0, 0);
@@ -722,6 +876,10 @@ function init() {
   cv.addEventListener("pointerdown", (e) => { dragging = true; lastX = e.clientX; vel = 0; cv.setPointerCapture(e.pointerId); });
   const end = () => { dragging = false; }; cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
   cv.addEventListener("pointermove", (e) => { if (dragging) { const d = (e.clientX - lastX) * 0.01; yaw += d; vel = d; lastX = e.clientX; if (still) renderOnce(); } });
+  cv.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    yaw += e.key === "ArrowLeft" ? -0.15 : 0.15; e.preventDefault(); if (still) renderOnce();
+  });
   window.addEventListener("pointermove", (e) => { if (!dragging) { tx = e.clientX / innerWidth - 0.5; ty = e.clientY / innerHeight - 0.5; } }, { passive: true });
 
   let visible = true, last = 0; const t0 = performance.now();
